@@ -1,30 +1,4 @@
-// VALTIER Luxury Jewelry Store
-// Proyecto listo para usar en Next.js + Tailwind.
-//
-// PARA PUBLICARLO:
-// 1. Crear proyecto Next.js:
-//    npx create-next-app@latest valtier
-//
-// 2. Entrar a la carpeta:
-//    cd valtier
-//
-// 3. Abrir en VS Code:
-//    code .
-//
-// 4. Reemplazar src/app/page.js con este archivo.
-//
-// 5. Ejecutar:
-//    npm run dev
-//
-// 6. Publicar gratis en:
-//    https://vercel.com
-//
-// 7. Comprar dominio y conectarlo:
-//    https://namecheap.com
-//
-// Dominio recomendado:
-// valtier.com
-//
+
 export default function ValtierLuxuryStore() {
   const products = [
     {
